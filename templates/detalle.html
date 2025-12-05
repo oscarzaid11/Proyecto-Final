@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block contenido %}
+
+<div class="detalle">
+    <img class="foto-detalle"
+     src="{{ url_for('static', filename='img/' + item.imagen) }}"
+     alt="{{ item.nombre }}">
+
+
+    <div>
+        <h2>{{ item.nombre }}</h2>
+        <p><strong>Categoría:</strong> {{ categoria|capitalize }}</p>
+        <p><strong>Precio:</strong> ${{ "%.2f"|format(item.precio) }}</p>
+        <p>{{ item.descripcion }}</p>
+
+        <a href="/" class="btn">Volver al menú</a>
+    </div>
+</div>
+
+{% endblock %}

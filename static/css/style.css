@@ -1,0 +1,67 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(150deg, #ffffff 0%, #c4e4ff 50%, #02647d 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 40px;
+}
+
+/* ===== Header ===== */
+header {
+    background: #5893e0;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+header a {
+    color: #ffd180;
+    text-decoration: none;
+}
+
+/* ===== Tortas Grid ===== */
+.grid-tortas { 
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;      /* Responsive */
+}
+
+.card-torta {
+    background: white;
+    width: 250px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 10px #0002;
+    text-align: center;
+}
+
+.card-torta img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    background: #ff6f00;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* ===== Single Torta Detail Page ===== */
+.torta-detalle {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.foto-detalle {
+    width: 350px;
+    border-radius: 10px;
+}
+

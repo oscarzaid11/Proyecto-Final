@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenido %}
+
+<h2>Menú completo</h2>
+
+{% for categoria, items in menu.items() %}
+    <h3>{{ categoria|capitalize }}</h3>
+
+    <div class="grid-items">
+        {% for item in items %}
+        <div class="card-item">
+            <img src="{{ url_for('static', filename='img/' ~ item.imagen) }}" alt="">
+
+            <h4>{{ item.nombre }}</h4>
+            <p>${{ "%.2f"|format(item.precio) }}</p>
+
+            <a class="btn" href="/menu/{{ categoria }}/{{ item.id }}">Ver detalle</a>
+        </div>
+        {% endfor %}
+    </div>
+{% endfor %}
+
+{% endblock %}
